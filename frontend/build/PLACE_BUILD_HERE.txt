@@ -1,0 +1,5 @@
+After running:
+
+npm run build
+
+Copy all generated files into this folder if needed.

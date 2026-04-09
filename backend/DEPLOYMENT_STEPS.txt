@@ -1,0 +1,13 @@
+Backend Deployment Steps
+
+1. Build the project:
+   mvn clean package
+
+2. Generated file:
+   target/backend.jar
+
+3. Run the backend:
+   java -jar backend.jar
+
+4. Verify APIs:
+   http://localhost:8080/students
